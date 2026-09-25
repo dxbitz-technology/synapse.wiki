@@ -1,0 +1,5 @@
+- [Home](https://github.com/dxbitz-technology/synapse/wiki/Home)
+- [Documentation](https://github.com/dxbitz-technology/synapse/wiki/Documentation)
+- [Endpoints](https://github.com/dxbitz-technology/synapse/wiki/Endpoints)
+- [Privacy policy](https://github.com/dxbitz-technology/synapse/wiki/Privacy-Policy)
+- [Terms of Service](https://github.com/dxbitz-technology/synapse/wiki/Terms-of-Service)
