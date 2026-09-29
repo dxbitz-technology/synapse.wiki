@@ -4,6 +4,8 @@ Replace `https://<site>` with the HTTPS address of your Frappe site. Synapse doe
 
 ## MCP connection
 
+This is the same endpoint for all compatible MCP clients. There are no separate Claude or ChatGPT URLs or provider settings.
+
 ```text
 https://<site>/api/method/synapse.mcp.handle_mcp
 ```

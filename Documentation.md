@@ -40,6 +40,16 @@ Check setup from the Synapse console or run:
 bench --site <site> execute synapse.mcp_tools.check.report
 ```
 
+## Client compatibility
+
+Use the same MCP URL and Frappe login with compatible clients, including Claude and ChatGPT. Choose the model inside your client. Synapse has no model selector and does not route calls to a model provider.
+
+Synapse uses stateless Streamable HTTP with JSON responses. The client must support that transport and Frappe's OAuth authorization-code flow with PKCE, or an existing supported authentication method. Model choice does not change profiles, permissions or audit logging.
+
+For ChatGPT, add a remote MCP connection with the existing Synapse endpoint and select OAuth authentication. Frappe's metadata and dynamic client registration settings are the same as above. Do not enter an OpenAI API key into Synapse. Connection availability and labels depend on your client and workspace; see the [current ChatGPT connection guide](https://developers.openai.com/plugins/build/app-quickstart#connect-your-mcp-server-in-chatgpt).
+
+Tool listings declare OAuth authentication without adding new scope requirements. Frappe continues to manage the configured OAuth scopes and credentials. The same declarations apply to custom tools; Synapse Profiles and document permissions still decide access.
+
 ## Access
 
 Enabled profiles are combined across the user's roles. A profile never replaces
@@ -115,8 +125,6 @@ Open a page at `/app/synapse-view/<name>`. Page access is restricted to System
 Manager by default. Disabled pages cannot be viewed. Maps, scatter charts and
 horizontal bar charts are not available. Markdown supports formatting and safe
 links; embedded HTML controls and images are removed.
-
-The Model Provider field is a label only. It does not configure a provider.
 
 ## Tests and support
 
